@@ -1,0 +1,19 @@
+Taruh foto di folder ini dengan nama persis seperti ini (huruf kecil, .jpg):
+
+hero.jpg                 foto utama di Beranda (tegak, 4:5)
+tentang.jpg              (mendatar, 4:3)
+pendidikan.jpg           (4:3)
+tujuan.jpg               (4:3)
+tools-development.jpg    (4:3)
+tools-desain.jpg         (4:3)
+tools-produktivitas.jpg  (4:3)
+hobi-gaming.jpg          (4:3)
+hobi-musik.jpg           (4:3)
+hobi-membaca.jpg         (4:3)
+hobi-fotografi.jpg       (4:3)
+hobi-olahraga.jpg        (4:3)
+hobi-ngopi.jpg           (4:3)
+kontak.jpg               (16:10)
+
+Kotak "Taruh foto di sini" otomatis ketutup foto. Gak perlu ubah kode.
+Foto otomatis di-crop dari tengah.
